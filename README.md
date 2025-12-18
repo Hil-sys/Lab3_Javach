@@ -1,1 +1,1 @@
-# Lab3_Javach
+java .\TaxiServiceSimulator.java - запуск
